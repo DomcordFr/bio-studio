@@ -1,0 +1,13 @@
+.git
+.git/**
+.github
+.github/**
+.vscode
+.vscode/**
+.env
+.env.*
+tests
+tests/**
+server.py
+wrangler.jsonc
+README.md
